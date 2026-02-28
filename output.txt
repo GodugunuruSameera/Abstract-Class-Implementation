@@ -1,0 +1,17 @@
+Entering Book Details...
+Enter Book Title: The Alchemist
+Enter Author Name: Paulo Coelho
+Enter Number of Pages: 208
+Book - Title: The Alchemist, Author: Paulo Coelho, Pages: 208
+
+Entering Movie Details...
+Enter Movie Title: Inception
+Enter Director Name: Christopher Nolan
+Enter Duration (in minutes): 148
+Movie - Title: Inception, Director: Christopher Nolan, Duration: 148 mins
+
+Entering Song Details...
+Enter Song Title: Imagine
+Enter Singer Name: John Lennon
+Enter Duration (in minutes): 3
+Song - Title: Imagine, Singer: John Lennon, Duration: 3 mins
